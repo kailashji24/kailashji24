@@ -7,7 +7,7 @@
 
 ## About me
 
-Data Specialist at Velza Global, working across DevOps, cloud infrastructure, backend development and applied AI. Based in Pune, India.
+Working across DevOps, cloud infrastructure, backend development and applied AI. Based in Pune, India.
 
 I build Python backends for AI applications and automate how they ship. My focus is reliable infrastructure, secure delivery, automated testing and maintainable systems.
 
